@@ -4,6 +4,6 @@
 - [Doku](https://docs.godotengine.org/de/4.x/) (de)
 ## Seiten Herr Hacker
 - [ezsh.info](https://ezsh.info/category/hacker-space) 
-- [Hacker-Space-Wiki](https://wiki.ezsh.info)
+- [Hacker-Space-Wiki](https://wiki.ezsh.info/doku.php?id=godot:home)
 ## Github 
 - [Doku](https://docs.github.com/de)
