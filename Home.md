@@ -1,7 +1,7 @@
 # wichtige Links
 ## Godot
 - [Godot Engine](https://godotengine.org/de/)
-- [Doku](https://docs.godotengine.org/de/4.x/)(de)
+- [Doku](https://docs.godotengine.org/de/4.x/) (de)
 ## Seiten Herr Hacker
 - [ezsh.info](https://ezsh.info/category/hacker-space) 
 - [Hacker-Space-Wiki](https://wiki.ezsh.info)
