@@ -5,6 +5,6 @@
 ## Seiten Herr Hacker
 - [ezsh.info](https://ezsh.info/category/hacker-space) 
 - [Hacker-Space-Wiki](https://wiki.ezsh.info/doku.php?id=godot:home)
-- [Youtube-Kanal](https://www.youtube.com/@ezsh-space)
+- [EZSH-Space](https://www.youtube.com/@ezsh-space) (Youtube Kanal)
 ## Github 
 - [Doku](https://docs.github.com/de)
