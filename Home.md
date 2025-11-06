@@ -2,7 +2,7 @@
 ## Godot
 - [Godot Engine](https://godotengine.org/de/)
 - [Doku](https://docs.godotengine.org/de/4.x/) (de)
-## Asstets
+## Assets
 - [Assets auf icht.io](https://itch.io/game-assets)
 - [opengamearts.org](https://opengameart.org/)
 ## Seiten Herr Hacker
